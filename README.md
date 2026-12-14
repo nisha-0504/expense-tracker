@@ -27,8 +27,7 @@ Open index.html in a web browser.
 
 ## AI Assistance
 
-ChatGPT was used for code implementation, debugging
-and understanding HTML, CSS and JavaScript concepts.
+AI tools were used for coding assistance, debugging and learning concepts.
 
 ## Live Demo
 
