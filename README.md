@@ -1,6 +1,6 @@
 # Income and Expense Tracker
 
-A simple web application for tracking daily income and expenses.
+A simple web application to track daily income and expenses.
 
 ## Features
 
@@ -13,8 +13,8 @@ A simple web application for tracking daily income and expenses.
 
 ## Technologies Used
 
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
 
 ## How to Run
@@ -27,7 +27,7 @@ Open index.html in a web browser.
 
 ## AI Assistance
 
-AI tools were used for coding assistance, debugging and learning concepts.
+AI tools were used for implementation and debugging assistance.
 
 ## Live Demo
 
