@@ -29,3 +29,7 @@ Open index.html in a web browser.
 
 ChatGPT was used for code implementation, debugging
 and understanding HTML, CSS and JavaScript concepts.
+
+## Live Demo
+
+https://nisha-0504.github.io/expense-tracker/
