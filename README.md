@@ -33,7 +33,3 @@ and understanding HTML, CSS and JavaScript concepts.
 ## Live Demo
 
 https://nisha-0504.github.io/expense-tracker/
-
-## Live Demo
-
-https://nisha-0504.github.io/expense-tracker/
